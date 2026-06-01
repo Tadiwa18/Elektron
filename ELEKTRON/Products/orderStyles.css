@@ -1,0 +1,421 @@
+/* ============================================
+   ORDERS PAGE STYLES
+   ============================================ */
+
+.orders-container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+.orders-container h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 24px;
+    color: #1a1a2e;
+}
+
+/* Empty State */
+.empty-orders {
+    text-align: center;
+    padding: 80px 20px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.empty-orders p {
+    color: #666;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+/* Order Card */
+.order-card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    border: 1px solid #f0f0f0;
+}
+
+/* Order Header */
+.order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.order-id {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.order-date {
+    font-size: 13px;
+    color: #888;
+    margin-top: 4px;
+}
+
+/* Status Badge with Image Icon */
+.order-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.status-icon-img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    display: inline-block;
+}
+
+/* Progress Bar */
+.progress-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 16px 0;
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.progress-step {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    flex: 1;
+    position: relative;
+}
+
+.progress-step::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    right: -50%;
+    width: 100%;
+    height: 2px;
+    background: #e0e0e0;
+    z-index: 0;
+}
+
+.progress-step:last-child::after {
+    display: none;
+}
+
+.progress-step.completed::after {
+    background: #27ae60;
+}
+
+/* Step Icon with Image */
+.step-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e0e0e0;
+    z-index: 1;
+    overflow: hidden;
+}
+
+.step-icon-img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    filter: grayscale(100%) opacity(0.5);
+}
+
+.progress-step.completed .step-icon,
+.progress-step.active .step-icon {
+    background: #27ae60;
+}
+
+.progress-step.completed .step-icon-img,
+.progress-step.active .step-icon-img {
+    filter: none;
+    opacity: 1;
+}
+
+.progress-step.active .step-icon {
+    box-shadow: 0 0 0 4px rgba(39, 174, 96, 0.2);
+}
+
+.step-label {
+    font-size: 11px;
+    font-weight: 600;
+    color: #888;
+    text-align: center;
+    line-height: 1.3;
+}
+
+.progress-step.completed .step-label,
+.progress-step.active .step-label {
+    color: #27ae60;
+}
+
+/* Order Items */
+.order-items {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.order-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.order-item img {
+    width: 80px;
+    height: 80px;
+    border-radius: 10px;
+    object-fit: cover;
+    background: #f8f9fa;
+}
+
+.order-item-details {
+    flex: 1;
+}
+
+.order-item-title {
+    font-weight: 600;
+    font-size: 15px;
+    color: #1a1a2e;
+    margin-bottom: 4px;
+}
+
+.order-item-meta {
+    font-size: 13px;
+    color: #888;
+}
+
+.order-item-price {
+    font-weight: 700;
+    color: #2c5aa0;
+    font-size: 16px;
+}
+
+/* Order Footer */
+.order-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.order-total {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a2e;
+}
+
+.order-delivery {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: #888;
+}
+
+.delivery-icon {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+/* Buttons */
+.btn-shop {
+    display: inline-block;
+    padding: 12px 24px;
+    background: #4169e1;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.btn-shop:hover {
+    background: #3457c9;
+    transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .order-header {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .progress-step::after {
+        display: none;
+    }
+    
+    .progress-bar {
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+    
+    .step-icon {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .step-icon-img {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+
+/* ============================================
+   REFUND SECTION STYLES
+   ============================================ */
+
+.refund-section {
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px dashed #e0e0e0;
+}
+
+.refund-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    background: #fff3e0;
+    color: #e65100;
+    border: 1px solid #ffcc80;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: none;
+    font-family: inherit;
+}
+
+.refund-btn:hover {
+    background: #ffe0b2;
+    transform: scale(1.02);
+}
+
+.refund-form {
+    display: none;
+    margin-top: 10px;
+    padding: 12px;
+    background: #fafafa;
+    border-radius: 10px;
+    animation: slideDown 0.2s ease-out;
+}
+
+.refund-form.visible {
+    display: block;
+}
+
+.refund-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: inherit;
+    resize: vertical;
+    min-height: 60px;
+    margin-bottom: 8px;
+}
+
+.refund-form textarea:focus {
+    outline: none;
+    border-color: #2c5aa0;
+}
+
+.refund-submit {
+    padding: 8px 16px;
+    background: #e74c3c;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.refund-submit:hover {
+    background: #c0392b;
+}
+
+.refund-status-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.refund-status-badge.pending {
+    background: #fff3e0;
+    color: #e65100;
+}
+
+.refund-status-badge.approved {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+.refund-status-badge.rejected {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.refund-reason-text {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+    font-style: italic;
+}
+
+@keyframes slideDown {
+    from { opacity: 0; transform: translateY(-5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.alert {
+    padding: 12px 16px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.alert-success {
+    background: #dcfce7;
+    color: #16a34a;
+    border: 1px solid #bbf7d0;
+}
+
+.alert-error {
+    background: #fee2e2;
+    color: #dc2626;
+    border: 1px solid #fecaca;
+}
